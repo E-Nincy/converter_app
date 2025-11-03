@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Universal Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌍 Universal Converter</h1>
+  </header>
+
+  <main>
+    <section class="converter">
+      <h2>Temperature Conversion</h2>
+      <input type="number" id="tempInput" placeholder="Enter temperature">
+      <select id="tempType">
+        <option value="fToC">Fahrenheit → Celsius</option>
+        <option value="cToF">Celsius → Fahrenheit</option>
+      </select>
+      <button id="convertTempBtn">Convert</button>
+      <p id="tempResult"></p>
+    </section>
+
+    <section class="converter">
+      <h2>Length Conversion</h2>
+      <input type="number" id="lengthInput" placeholder="Enter length">
+      <select id="lengthType">
+        <option value="cmToIn">Centimeters → Inches</option>
+        <option value="inToCm">Inches → Centimeters</option>
+      </select>
+      <button id="convertLengthBtn">Convert</button>
+      <p id="lengthResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Universal Converter</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
